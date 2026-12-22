@@ -1,49 +1,179 @@
-
-
+/* GENERAL */
 body {
   background-color: var(--bg-color);
   color: var(--text-color);
-
 
   display: flex;
   justify-content: center;
   align-items: center;
 }
-
-
 
 .container {
   font-family: var(--body-font);
 
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 
   min-height: 100vh;
   width: 100vw;
-  transition: background-color 0.4s, color 0.4s;
+  transition:
+    background-color 0.4s,
+    color 0.4s;
 }
 
+/* MODES */
+.light {
+  background-color: var(--light-bg-color);
+  color: var(--light-text-color);
+}
 
+.dark {
+  background-color: var(--dark-bg-color);
+  color: var(--dark-text-color);
+}
+
+/* HERO SECTION */
 
 .hero {
   font-family: var(--display-font);
   font-size: 200px;
 
   display: flex;
+  flex-direction: column;
   justify-content: center;
   align-items: center;
 
-  cursor:crosshair;
+  cursor: crosshair;
+
+  height: 100vh;
 }
 
-.light {
-  background-color: var(--light-bg-color);
+.btn-container {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-btn {
+  width: 100px;
+  height: 50px;
+  border-radius: 25px;
+  background-color: black;
+  color: white;
+}
+
+/* SECTIONS SECTION (great name) */
+
+.sections-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+.experience,
+.projects,
+.contact,
+.about {
+  display: flex;
+  font-size: 25px;
+  font-family: var(--display-font);
   color: var(--light-text-color);
 }
 
+/* EXPERIENCE SECTION */
 
-.dark {
-  background-color: var(--dark-bg-color);
-  color: var(--dark-text-color);
+.experience {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1500px;
+
+  gap: 50px;
+}
+.experience-title {
+  align-self: center;
+}
+.exp-item {
+  font-family: var(--body-font);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.exp-left-side {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  flex: 2;
+  gap: 20px;
+}
+
+.exp-header {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-start;
+}
+
+.exp-logo {
+}
+
+.title-box {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.title {
+  font: 30px;
+  font-weight: 700;
+}
+
+.date-range {
+  font: 22px;
+  font-weight: 400;
+  color: rgb(53, 53, 53);
+}
+
+/* carousel */
+
+.carousel {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  align-items: center;
+}
+
+.carousel-img {
+  width: 200px;
+  height: 200px;
+  background: black;
+}
+
+/* right side exp */
+
+.exp-desc {
+  margin: 5px;
+  flex: 1;
+}
+
+/* PROJECTS SECTION */
+
+.projects {
+}
+
+/* CONTACT SECTION */
+.contact {
+}
+
+/* ABOUT SECTION */
+.about {
 }
